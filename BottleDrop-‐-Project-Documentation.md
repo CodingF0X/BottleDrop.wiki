@@ -12,6 +12,7 @@ The primary goal of this sample is to demonstrate several software-architecture 
 * Circuit Breaker Pattern
 * Service Discovery
 * Spring Cloud Config
+* Clean Architecture and SOLID principles
 
 ## Application functionality
 
