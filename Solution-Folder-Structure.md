@@ -11,7 +11,6 @@ In all the descriptions on this wiki, I assume that you are working from Visual 
 ├── Drop_Point
 ├── User
 ├── frontend
-├── Vue_frontend
 ├── Eureka-Server
 ├── config-server
 ├── docker-compose.yml
@@ -85,6 +84,11 @@ Warehouse
 ### Drop Point 
 ```
 Drop_Point
+To Be Added soon...
+```
+### User 
+```
+User
 To Be Added soon...
 ```
 
