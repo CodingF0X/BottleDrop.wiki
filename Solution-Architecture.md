@@ -21,4 +21,11 @@ For the Bar Service, it consumes the following endpoint: * /api/warehouse/replen
 - Both services must be registered in Eureka Server. <br/>
 - Both Services need to create an instance of Spring Cloud Config in order to fetch their configurations. In the context of this lab project, they will fetch the API endpoints that they allowed to consume.<br/>
 - As a good practice, both services should be wrapped by opossum, to prevent any cascading failures. <br/>
+** For testing purposes ** 
+Via Spring Cloud Config, I shared multiple API endpoints between Warehouse and Bar, so performing Get and Post operations can be demonstrated. 
+•	Starting with Bar Service, it can send Get request to Warehouse service to retrieve all beverages available in warehouse. (This operation is not available beyond the scope of testing). Endpoint available for bar to perform this operation is: * /api/warehouse/getAllBeverages *. 
+•	Meanwhile Warehouse Service sends Get request to Bar Service to retrieve all bars available. Endpoint for this operation : * /api/bar/getAllBars * 
+In order to validate the existence of these endpoints in the Spring Cloud Config server. Locate the config folder in the server by navigating to : * C:....\config-server\src\main\resources\config * where you will find the configuration for each Microservice.
+
+
 
