@@ -86,7 +86,7 @@ Actors/Roles: Warehouse Assistance, Bartender, Stockist, Planner, and Visitor.
 
 bottleDrop domain model depicted as 
 a UML class diagram, Use Case Diagram and Drawings with DDD-specific annotations please follow the link down below to view the DDD modeling: <br/> 
-[To Domain Modeling page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/Domain-Driven-Design-Modeling) <br/> <br/>
+[To Domain Modeling page](https://github.com/CodingF0X/BottleDrop/wiki/Domain-Driven-Design-Model) <br/> <br/>
 Down below in the architecture section we provide UML Diagrams for the system.
 
 ## Architecture design
