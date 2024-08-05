@@ -91,12 +91,12 @@ Down below in the architecture section we provide UML Diagrams for the system.
 
 ## Architecture design
 The architecture of the bottleDrop system is designed using Domain-Driven Design principles. It includes three (integrated) bounded contexts: Warehouse, Bar, and Drop Point. Below, we provide UML class diagrams for each bounded context to illustrate their structure and relationships. Also provided UML Use Case Diagrams to demonstrate how each actor interact within their respective bounded context. <br/>
-[To the UML Diagrams Page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/UML-Diagrams) <br/> <br/>
+[To the UML Diagrams Page](https://github.com/CodingF0X/BottleDrop/wiki/UML-Diagrams) <br/> <br/>
 
 ## Data Modeling
 In this section we demonstrate the data modeling by defining and organizing data structures and their relationships to support the requirements of the application. It includes the conceptual model, which outlines the database workload, high-level structure and relationships, and the physical model, which details the actual database design.
 For more details please follow the link below: <br/>
-[To Data Modeling Page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/Data-Modeling)
+[To Data Modeling Page](https://github.com/CodingF0X/BottleDrop/wiki/Data-Modeling)
 
 ## Implementation
 
@@ -134,7 +134,7 @@ This describes the technologies and Framowrks/libraries used to build this appli
 
 ### Solution architecture
 
-[Link to Solution Architecture Page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/Solution-Architecture)
+[Link to Solution Architecture Page](https://github.com/CodingF0X/BottleDrop/wiki/Solution-Architecture)
 
 
 ## Development Flow
