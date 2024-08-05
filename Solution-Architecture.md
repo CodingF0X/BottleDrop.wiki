@@ -1,5 +1,5 @@
 The diagram below highlights the functional parts of the system. Each part is a microservice runs independently from each other to perform certain business functions. These services represent their respective bounded context in the DDD. <br/> <br/>
-![Domain_Driven_Design_-_MSA](uploads/89bc99a9828edeab8d423e44a1e22071/Domain_Driven_Design_-_MSA.jpg)
+![Domain Driven Design - MSA](https://github.com/user-attachments/assets/fd26baf7-fb10-4941-acc3-f7656a031152)
 <br/> <br/>
 # Functional parts
 ## Web App UI
