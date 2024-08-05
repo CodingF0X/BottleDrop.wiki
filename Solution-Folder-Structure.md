@@ -84,7 +84,32 @@ Warehouse
 ### Drop Point 
 ```
 Drop_Point
-To Be Added soon...
+├── .mvn/
+├── .vscode/
+├── src/
+│   └── main/
+│       └── java/
+│           └── com/
+│               └── bottleDrop/
+│                   └── dp/
+│                       ├── DropBottleRequest.java         DTO Class for empty bottles
+│                       ├── DropPoint.java                 DropPoint Class
+│                       ├── DropPointRepository.java       Repository interface extends JPA
+│                       ├── DropPointService.java          Business Logic
+│                       ├── ManagementController.java      RESTConroller
+│                       └── DropPointApplication.java      Application entry point
+├── resources/
+│   ├── static/
+│   ├── templates/
+│   ├── application.properties
+│   └── maven.properties
+├── test/
+├── target/
+├── .gitignore
+├── HELP.md
+├── mvnw
+├── mvnw.cmd
+└── pom.xml                                   
 ```
 ### User 
 ```
