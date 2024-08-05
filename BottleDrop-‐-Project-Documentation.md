@@ -132,6 +132,12 @@ This describes the technologies and Framowrks/libraries used to build this appli
 
 14- Spring Cloud Config: provides a central place to manage external properties for applications across all environments. This helps in maintaining consistency and reducing duplication.
 
+15- Spring Boot: Spring Boot is an extension of the Spring framework that simplifies the process of creating standalone, production-grade Spring applications by reducing the amount of boilerplate configuration.
+
+16- ResilienceJ: is a spring boot library which implements Circuit Breaker design pattern prevents repeated execution of failing operations by transitioning to an "OPEN" state after a set failure threshold. This allows the service time to recover before testing again in a "HALF-OPEN" state, enhancing application resilience.
+
+17- PostgreSQL: is an advanced open-source relational database management.
+
 ### Solution architecture
 
 [Link to Solution Architecture Page](https://github.com/CodingF0X/BottleDrop/wiki/Solution-Architecture)
