@@ -1,14 +1,17 @@
 # BottleDrop - An event location management system
 ## Summary
 
-BottleDrop is a distributed microservices application designed to manage beverage services at an event. It consists of four contexts: Warehouse, Bar, Drop Point and Bar. The Bar microservice handles beverage stock management and visitor orders, while relying on the Warehouse for inventory replenishment. Drop Point service communicates with the Warehouse for bottle returns.
+BottleDrop is a distributed microservices application designed to manage beverage services at an event. It consists of four contexts (Microservices): Warehouse, Bar, Drop Point, Bar and User. The Bar microservice handles beverage stock management and visitor orders, while relying on the Warehouse for inventory replenishment. Drop Point service communicates with the Warehouse for empty bottles returns.
 
 This repo contains a sample application based on a bottle drop system.\
 The primary goal of this sample is to demonstrate several software-architecture and concepts like:
 
-* Microservices
+* Synchronous Microservices architecture
 * MVC and N-Tiered Architecture
 * Domain Driven Design (DDD)
+* Circuit Breaker Pattern
+* Service Discovery
+* Spring Cloud Config
 
 ## Application functionality
 
@@ -78,3 +81,61 @@ Name: User Interface \
 Short Description: The system must provide a user-friendly interface for managing stock, placing orders, and processing returns.\
 Priority: High \
 Actors/Roles: Warehouse Assistance, Bartender, Stockist, Planner, and Visitor.
+
+### Description of the domain concepts (domain model)
+
+bottleDrop domain model depicted as 
+a UML class diagram, Use Case Diagram and Drawings with DDD-specific annotations please follow the link down below to view the DDD modeling: <br/> 
+[To Domain Modeling page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/Domain-Driven-Design-Modeling) <br/> <br/>
+Down below in the architecture section we provide UML Diagrams for the system.
+
+## Architecture design
+The architecture of the bottleDrop system is designed using Domain-Driven Design principles. It includes three (integrated) bounded contexts: Warehouse, Bar, and Drop Point. Below, we provide UML class diagrams for each bounded context to illustrate their structure and relationships. Also provided UML Use Case Diagrams to demonstrate how each actor interact within their respective bounded context. <br/>
+[To the UML Diagrams Page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/UML-Diagrams) <br/> <br/>
+
+## Data Modeling
+In this section we demonstrate the data modeling by defining and organizing data structures and their relationships to support the requirements of the application. It includes the conceptual model, which outlines the database workload, high-level structure and relationships, and the physical model, which details the actual database design.
+For more details please follow the link below: <br/>
+[To Data Modeling Page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/Data-Modeling)
+
+## Implementation
+
+### Technologies
+This describes the technologies and Framowrks/libraries used to build this application.
+
+1- Express.js : A web application framework for Node.js, designed for building web applications and APIs. It simplifies the process of handling HTTP requests, middleware integration, and routing.
+
+2- MongoDB: A NoSQL database known for its high performance, flexibility, and scalability. It stores data in a JSON-like format called BSON, making it easy to work with data in a document-oriented manner.
+
+3- React.js : A JavaScript library for building user interfaces, particularly single-page applications. It allows developers to create reusable UI components and manage the state of those components efficiently.
+
+4- Redux: A state management library for JavaScript applications, often used with React. It centralizes application state in a single store, making state changes predictable and easier to debug.
+
+5- Redux Toolkit: A set of tools and best practices for efficient Redux development. It simplifies configuration, reduces boilerplate code, and includes utilities for common tasks like state slicing and middleware integration.
+
+6- Eureka:  A service discovery tool developed by Netflix for locating services in a distributed system. It helps microservices find and communicate with each other without hardcoding their locations.
+
+7- Eureka-js-client: A JavaScript client for integrating with Netflix Eureka service discovery. It allows Node.js applications to register with and discover other services in a microservices architecture.
+
+8- opossum: A JavaScript library implements Circuit breaker pattern which is used in microservices architecture to prevent cascading failures. It monitors remote service calls and stops making requests to a failing service, providing a fallback option until the service recovers.
+
+9- N-Tiered architectural pattern: A software architecture model that separates an application into logical layers, typically including presentation, business logic, and data access layers. This separation promotes maintainability and scalability.
+
+10- Microservice architecture pattern: An architectural style where an application is composed of small, independent services that communicate over network protocols. Each service is designed to handle a specific business function, promoting flexibility and resilience.
+
+11- MVC architectural pattern was used: The Model-View-Controller pattern separates an application into three interconnected components: Model (data), View (UI), and Controller (business logic). This separation improves organization and modularity.
+.
+
+12- Docker: A platform for developing, shipping, and running applications inside lightweight, portable containers. Docker containers package an application with its dependencies, ensuring consistent environments across development, testing, and production.
+
+13- MongoDB Atlas: cloud database service for MongoDB, it provides features like global distribution, high availability, and performance monitoring.
+
+14- Spring Cloud Config: provides a central place to manage external properties for applications across all environments. This helps in maintaining consistency and reducing duplication.
+
+### Solution architecture
+
+[Link to Solution Architecture Page](https://git.inf.fh-dortmund.de/01/jaalk001/dmsa-sose24-teamfox/-/wikis/Solution-Architecture)
+
+
+## Development Flow
+![Planning_-_Workflow](uploads/27e487497984407d283b8883fe4166ec/Planning_-_Workflow.jpg)
